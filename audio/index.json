@@ -1,0 +1,322 @@
+[
+  {
+    "path": "audio/wav/01_ui_hologram/01_holo_click_01.wav",
+    "sha256": "9a6ab1776cea2bf5896c0bfdb5871d51ae8cf8412b769d3d59c9312187d1d725",
+    "dBTP": -4.01951,
+    "seconds": 0.19,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/01_ui_hologram/02_sweep_scan_01.wav",
+    "sha256": "f560d7d6c16283ce576120a50da6bcab332a4f3356426476d4eeb0dcd4b44e08",
+    "dBTP": -6.39429,
+    "seconds": 0.93,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/01_ui_hologram/03_pane_open_01.wav",
+    "sha256": "d95b170d865d814753c3037ec84efda853cfe7d0b2519d37c432aab016a38108",
+    "dBTP": -3.2225,
+    "seconds": 0.55,
+    "loop": false,
+    "rms_db": -17.04
+  },
+  {
+    "path": "audio/wav/01_ui_hologram/04_denied_01.wav",
+    "sha256": "c3f23e747fd44c1e3479c13090cbda12cf32dd43c688ec72564f2793f1b7c934",
+    "dBTP": -5.14178,
+    "seconds": 0.54,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/01_ui_hologram/05_confirm_01.wav",
+    "sha256": "b67b6eabdd3cd27f09a270e638345630ac1c2dfd024f6481e9e95188692c8271",
+    "dBTP": -5.95995,
+    "seconds": 0.48,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/02_laser_plasma/01_pulse_burst_01.wav",
+    "sha256": "d486640a2a493cb9393d604a7adac85dc1f0eb2f933f0b0763b7a2313ed04c2b",
+    "dBTP": -3.21509,
+    "seconds": 0.85,
+    "loop": false,
+    "rms_db": -18.566
+  },
+  {
+    "path": "audio/wav/02_laser_plasma/02_laser_beam_01.wav",
+    "sha256": "7ac229b510b6b9327f518ffe52296d188d8ceb5373dda23419d1fc4857c0632a",
+    "dBTP": -4.82457,
+    "seconds": 1.08,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/02_laser_plasma/03_core_charge_01.wav",
+    "sha256": "ae739126ebe43e09d09251e33b20e887737c4211a9a1379beadfaf8b5c38c4f6",
+    "dBTP": -3.20622,
+    "seconds": 1.72,
+    "loop": false,
+    "rms_db": -17.38
+  },
+  {
+    "path": "audio/wav/02_laser_plasma/04_heat_vent_01.wav",
+    "sha256": "b1760f507833f7afb5f1028ccc7553b7a059e20c0f307c4216618745d49c2168",
+    "dBTP": -3.14498,
+    "seconds": 1.35,
+    "loop": false,
+    "rms_db": -16.322
+  },
+  {
+    "path": "audio/wav/02_laser_plasma/05_plasma_bolt_01.wav",
+    "sha256": "2a23f76be2a4b08cf6d7c53643a673ca8b93c912ea91b6481d3cad867b6264da",
+    "dBTP": -3.20676,
+    "seconds": 0.82,
+    "loop": false,
+    "rms_db": -19.461
+  },
+  {
+    "path": "audio/wav/03_cyber_hacking/01_decrypt_01.wav",
+    "sha256": "814a32c719c1fb60e0f1547b22eb0c46aa2cdeed49f0ece49be9b2f602d75ade",
+    "dBTP": -3.21463,
+    "seconds": 0.78,
+    "loop": false,
+    "rms_db": -17.613
+  },
+  {
+    "path": "audio/wav/03_cyber_hacking/02_terminal_keys_01.wav",
+    "sha256": "5a366d3499eefcb874d17a134c98eac2307b79bbd4530779b2e8bef05e0287c1",
+    "dBTP": -3.22149,
+    "seconds": 1.05,
+    "loop": false,
+    "rms_db": -19.232
+  },
+  {
+    "path": "audio/wav/03_cyber_hacking/03_firewall_01.wav",
+    "sha256": "5c35e3f44d1aaa7f64a57b7979083faa0ff352270dc85d540364dcb37624bd97",
+    "dBTP": -6.33964,
+    "seconds": 0.96,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/03_cyber_hacking/04_breach_success_01.wav",
+    "sha256": "61a4d9b5ed83319dc1382bbb7bdfaf46e6ccd96bd30713822cbd220017665766",
+    "dBTP": -4.58028,
+    "seconds": 0.65,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/03_cyber_hacking/05_data_stream_01.wav",
+    "sha256": "412da7453ad5f63d35ffc0df192798bd0e34d272067bba5ffc962bfea865ab4e",
+    "dBTP": -4.63479,
+    "seconds": 0.83,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/04_starship_doors/01_airlock_open_01.wav",
+    "sha256": "7e118b91d6a05e9dfe88d676e4a2280cbd2d09727d67a2bb9552e63d662df7f6",
+    "dBTP": -3.95556,
+    "seconds": 2.0,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/04_starship_doors/02_airlock_close_01.wav",
+    "sha256": "0b133be05b23cd8d56fd98ab05bac75294ef299672995c58fa09ae697d0be0b9",
+    "dBTP": -3.60652,
+    "seconds": 1.6,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/04_starship_doors/03_engine_start_01.wav",
+    "sha256": "68e1a3c018ed78018e9e0384aec33a8d9a592f8130f5c64cf077aac1a8449dda",
+    "dBTP": -5.80938,
+    "seconds": 2.9,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/04_starship_doors/04_hyperspace_01.wav",
+    "sha256": "0ba9fa34c150cd042bca27daebc4a76b33dc0b75aa5e8d9c67ccafab2314cce8",
+    "dBTP": -3.98477,
+    "seconds": 2.65,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/04_starship_doors/05_radar_ping_01.wav",
+    "sha256": "76166b1951030fb1b527ef6142697aa65fa1e2200ad08f46da44a72da9d88b0f",
+    "dBTP": -3.2172,
+    "seconds": 1.22,
+    "loop": false,
+    "rms_db": -18.791
+  },
+  {
+    "path": "audio/wav/05_mech_servos/01_hydraulic_step_01.wav",
+    "sha256": "f116d972843574748f32b5af378e444dc0b3b5a1466e2a571973d57c609cf7b1",
+    "dBTP": -3.12565,
+    "seconds": 1.1,
+    "loop": false,
+    "rms_db": -19.214
+  },
+  {
+    "path": "audio/wav/05_mech_servos/02_armor_latch_01.wav",
+    "sha256": "681a39c01cf44ff0bb9970c0cad161c46e4d3ea17e12e4a2cc65a56fb96a5bd5",
+    "dBTP": -3.19159,
+    "seconds": 0.8,
+    "loop": false,
+    "rms_db": -19.23
+  },
+  {
+    "path": "audio/wav/05_mech_servos/03_booster_ignite_01.wav",
+    "sha256": "6ebe3c36681ac9bbcfbf1ebb8740c63569e660e47c3b4d6406c2d3ff629f9d93",
+    "dBTP": -3.96115,
+    "seconds": 1.66,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/05_mech_servos/04_joint_turn_01.wav",
+    "sha256": "db20936c3d8d465a0c377423aa044efd06d10a13b02a22bdc4a24af003883c92",
+    "dBTP": -4.3313,
+    "seconds": 1.32,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/05_mech_servos/05_power_down_01.wav",
+    "sha256": "559fd73ac8287bb4244e81e73a9b9e43ae981ded8f643d192335778d08cd14df",
+    "dBTP": -4.26256,
+    "seconds": 1.74,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/06_shields_impacts/01_shield_hit_01.wav",
+    "sha256": "53119566137aa5a828b8cafda2cbc5fba2c9b0f53ec7a879aa0cac6a9a1f0b06",
+    "dBTP": -3.16441,
+    "seconds": 0.84,
+    "loop": false,
+    "rms_db": -19.994
+  },
+  {
+    "path": "audio/wav/06_shields_impacts/02_barrier_break_01.wav",
+    "sha256": "2096b5ad4ce179791b0d9d2c81384b3265bb39260b7042471cd7771ff364d06c",
+    "dBTP": -3.21785,
+    "seconds": 1.44,
+    "loop": false,
+    "rms_db": -18.624
+  },
+  {
+    "path": "audio/wav/06_shields_impacts/03_metal_sparks_01.wav",
+    "sha256": "06ff83ddaa4d449abeee46b57dad9ee4bed0faf4458883334b1c4c4014e2f676",
+    "dBTP": -2.96885,
+    "seconds": 0.7,
+    "loop": false,
+    "rms_db": -19.319
+  },
+  {
+    "path": "audio/wav/06_shields_impacts/04_hull_strike_01.wav",
+    "sha256": "8025986f9423d9cc8627b04c7f6eab48dd263f189c1c7e77a81aae564ae4ad8c",
+    "dBTP": -3.20856,
+    "seconds": 1.19,
+    "loop": false,
+    "rms_db": -21.244
+  },
+  {
+    "path": "audio/wav/06_shields_impacts/05_deflect_01.wav",
+    "sha256": "e7dacc550caf3e73a6281846bd53e67beb2241a71e61461e51ac56a1ad8849aa",
+    "dBTP": -3.21136,
+    "seconds": 0.67,
+    "loop": false,
+    "rms_db": -19.511
+  },
+  {
+    "path": "audio/wav/07_medbay_stims/01_nano_inject_01.wav",
+    "sha256": "1ee9349712c361bb53cad418ed86cc4d4f3a125011fb2ef442383914d4981e0d",
+    "dBTP": -3.12196,
+    "seconds": 0.93,
+    "loop": false,
+    "rms_db": -16.931
+  },
+  {
+    "path": "audio/wav/07_medbay_stims/02_vitals_scan_01.wav",
+    "sha256": "bd44e9fc75d5fe7e8b6a72a6c4df551f8ae48ae6161984adf0850bba0f5d1ab4",
+    "dBTP": -3.22083,
+    "seconds": 1.56,
+    "loop": false,
+    "rms_db": -18.295
+  },
+  {
+    "path": "audio/wav/07_medbay_stims/03_cryo_release_01.wav",
+    "sha256": "b4030c37898178ff102473124c6ce7d233b8864c53974203a95e1a0bc076f14a",
+    "dBTP": -3.22002,
+    "seconds": 2.0,
+    "loop": false,
+    "rms_db": -17.365
+  },
+  {
+    "path": "audio/wav/07_medbay_stims/04_tissue_repair_01.wav",
+    "sha256": "3fab68a1dbf839748782f63c511c9c46bad7ac5701b951a7d0aabe91c1698838",
+    "dBTP": -5.89702,
+    "seconds": 1.21,
+    "loop": false,
+    "rms_db": -16.138
+  },
+  {
+    "path": "audio/wav/07_medbay_stims/05_stim_dose_01.wav",
+    "sha256": "561d5df81faeb978f011e493458c7a5aefd5d8aeb055e3daf6087369f0f409f7",
+    "dBTP": -3.15324,
+    "seconds": 0.61,
+    "loop": false,
+    "rms_db": -17.045
+  },
+  {
+    "path": "audio/wav/08_ambient_loops/01_bridge_hum_01.wav",
+    "sha256": "36c490d1f9e094279e6645bc99a00ec098a119a2319582aeba363e2027e6fb86",
+    "dBTP": -9.93246,
+    "seconds": 8.0,
+    "loop": true,
+    "rms_db": -20.446
+  },
+  {
+    "path": "audio/wav/08_ambient_loops/02_electric_rain_01.wav",
+    "sha256": "1828eab0b1dd81497ffc133bc92f4ea2ff73fa4918087b7935ca30d1aa5d80fb",
+    "dBTP": -8.30468,
+    "seconds": 10.0,
+    "loop": true,
+    "rms_db": -20.446
+  },
+  {
+    "path": "audio/wav/08_ambient_loops/03_station_vent_01.wav",
+    "sha256": "2c76f93749990b69c56a7b10605898bfd04b82779d55b649e7c41f440e83fd3c",
+    "dBTP": -9.17766,
+    "seconds": 8.0,
+    "loop": true,
+    "rms_db": -20.446
+  },
+  {
+    "path": "audio/wav/08_ambient_loops/04_lab_resonance_01.wav",
+    "sha256": "410d473b39c9890caaea8209505ec60b095279e5b8d1a69cb827ba95dc592f46",
+    "dBTP": -10.94491,
+    "seconds": 12.0,
+    "loop": true,
+    "rms_db": -20.446
+  },
+  {
+    "path": "audio/wav/08_ambient_loops/05_reactor_room_01.wav",
+    "sha256": "c2997c97e528fa5f0b281de4e885a4d63d2e6ab9be11981300a5dafa0c1ca977",
+    "dBTP": -10.65071,
+    "seconds": 10.0,
+    "loop": true,
+    "rms_db": -20.446
+  }
+]

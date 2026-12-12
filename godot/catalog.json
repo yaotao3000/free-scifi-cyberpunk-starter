@@ -1,0 +1,21 @@
+{
+  "themes": [
+    "01_orbital_cyan"
+  ],
+  "scenes": [
+    "art/scenes/bg_01_starship_bridge.jpg"
+  ],
+  "calls": [
+    "art/holo/01_commander_portrait_aqua.png"
+  ],
+  "audio": [
+    "audio/wav/01_ui_hologram/05_confirm_01.wav",
+    "audio/wav/02_laser_plasma/01_pulse_burst_01.wav",
+    "audio/wav/03_cyber_hacking/01_decrypt_01.wav",
+    "audio/wav/04_starship_doors/01_airlock_open_01.wav",
+    "audio/wav/05_mech_servos/01_hydraulic_step_01.wav",
+    "audio/wav/06_shields_impacts/01_shield_hit_01.wav",
+    "audio/wav/07_medbay_stims/02_vitals_scan_01.wav",
+    "audio/wav/08_ambient_loops/01_bridge_hum_01.wav"
+  ]
+}

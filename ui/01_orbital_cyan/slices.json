@@ -1,0 +1,850 @@
+{
+  "main_panel": {
+    "rect": [
+      2,
+      2,
+      360,
+      216
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/main_panel.png",
+    "svg": "ui/01_orbital_cyan/svg/main_panel.svg"
+  },
+  "dialog": {
+    "rect": [
+      368,
+      2,
+      360,
+      216
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/dialog.png",
+    "svg": "ui/01_orbital_cyan/svg/dialog.svg"
+  },
+  "mission_card": {
+    "rect": [
+      734,
+      2,
+      360,
+      216
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/mission_card.png",
+    "svg": "ui/01_orbital_cyan/svg/mission_card.svg"
+  },
+  "inventory_panel": {
+    "rect": [
+      1100,
+      2,
+      360,
+      216
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/inventory_panel.png",
+    "svg": "ui/01_orbital_cyan/svg/inventory_panel.svg"
+  },
+  "tooltip": {
+    "rect": [
+      2,
+      224,
+      360,
+      216
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/tooltip.png",
+    "svg": "ui/01_orbital_cyan/svg/tooltip.svg"
+  },
+  "title_bar": {
+    "rect": [
+      368,
+      224,
+      336,
+      68
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/title_bar.png",
+    "svg": "ui/01_orbital_cyan/svg/title_bar.svg"
+  },
+  "skill_bar": {
+    "rect": [
+      710,
+      224,
+      336,
+      68
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/skill_bar.png",
+    "svg": "ui/01_orbital_cyan/svg/skill_bar.svg"
+  },
+  "status_bar": {
+    "rect": [
+      1052,
+      224,
+      336,
+      68
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/status_bar.png",
+    "svg": "ui/01_orbital_cyan/svg/status_bar.svg"
+  },
+  "toast": {
+    "rect": [
+      2,
+      446,
+      336,
+      68
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/toast.png",
+    "svg": "ui/01_orbital_cyan/svg/toast.svg"
+  },
+  "button_normal": {
+    "rect": [
+      344,
+      446,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/button_normal.png",
+    "svg": "ui/01_orbital_cyan/svg/button_normal.svg"
+  },
+  "button_hover": {
+    "rect": [
+      566,
+      446,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/button_hover.png",
+    "svg": "ui/01_orbital_cyan/svg/button_hover.svg"
+  },
+  "button_pressed": {
+    "rect": [
+      788,
+      446,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/button_pressed.png",
+    "svg": "ui/01_orbital_cyan/svg/button_pressed.svg"
+  },
+  "button_disabled": {
+    "rect": [
+      1010,
+      446,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/button_disabled.png",
+    "svg": "ui/01_orbital_cyan/svg/button_disabled.svg"
+  },
+  "button_focus": {
+    "rect": [
+      1232,
+      446,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/button_focus.png",
+    "svg": "ui/01_orbital_cyan/svg/button_focus.svg"
+  },
+  "tab_idle": {
+    "rect": [
+      2,
+      520,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/tab_idle.png",
+    "svg": "ui/01_orbital_cyan/svg/tab_idle.svg"
+  },
+  "tab_active": {
+    "rect": [
+      224,
+      520,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/tab_active.png",
+    "svg": "ui/01_orbital_cyan/svg/tab_active.svg"
+  },
+  "input_normal": {
+    "rect": [
+      446,
+      520,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/input_normal.png",
+    "svg": "ui/01_orbital_cyan/svg/input_normal.svg"
+  },
+  "input_focus": {
+    "rect": [
+      668,
+      520,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/input_focus.png",
+    "svg": "ui/01_orbital_cyan/svg/input_focus.svg"
+  },
+  "dropdown": {
+    "rect": [
+      890,
+      520,
+      216,
+      60
+    ],
+    "margins_ltrb": [
+      29,
+      29,
+      29,
+      29
+    ],
+    "png": "ui/01_orbital_cyan/png/dropdown.png",
+    "svg": "ui/01_orbital_cyan/svg/dropdown.svg"
+  },
+  "portrait_frame": {
+    "rect": [
+      1112,
+      520,
+      160,
+      160
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/portrait_frame.png",
+    "svg": "ui/01_orbital_cyan/svg/portrait_frame.svg"
+  },
+  "minimap_frame": {
+    "rect": [
+      1278,
+      520,
+      160,
+      160
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/minimap_frame.png",
+    "svg": "ui/01_orbital_cyan/svg/minimap_frame.svg"
+  },
+  "radar_frame": {
+    "rect": [
+      2,
+      686,
+      160,
+      160
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/radar_frame.png",
+    "svg": "ui/01_orbital_cyan/svg/radar_frame.svg"
+  },
+  "viewport_frame": {
+    "rect": [
+      168,
+      686,
+      160,
+      160
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/viewport_frame.png",
+    "svg": "ui/01_orbital_cyan/svg/viewport_frame.svg"
+  },
+  "skill_slot": {
+    "rect": [
+      334,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/skill_slot.png",
+    "svg": "ui/01_orbital_cyan/svg/skill_slot.svg"
+  },
+  "skill_ready": {
+    "rect": [
+      424,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/skill_ready.png",
+    "svg": "ui/01_orbital_cyan/svg/skill_ready.svg"
+  },
+  "skill_active": {
+    "rect": [
+      514,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/skill_active.png",
+    "svg": "ui/01_orbital_cyan/svg/skill_active.svg"
+  },
+  "skill_locked": {
+    "rect": [
+      604,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/skill_locked.png",
+    "svg": "ui/01_orbital_cyan/svg/skill_locked.svg"
+  },
+  "item_slot": {
+    "rect": [
+      694,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/item_slot.png",
+    "svg": "ui/01_orbital_cyan/svg/item_slot.svg"
+  },
+  "item_rare": {
+    "rect": [
+      784,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/item_rare.png",
+    "svg": "ui/01_orbital_cyan/svg/item_rare.svg"
+  },
+  "item_selected": {
+    "rect": [
+      874,
+      686,
+      84,
+      84
+    ],
+    "margins_ltrb": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "png": "ui/01_orbital_cyan/png/item_selected.png",
+    "svg": "ui/01_orbital_cyan/svg/item_selected.svg"
+  },
+  "health_track": {
+    "rect": [
+      964,
+      686,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/health_track.png",
+    "svg": "ui/01_orbital_cyan/svg/health_track.svg"
+  },
+  "health_fill": {
+    "rect": [
+      1226,
+      686,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/health_fill.png",
+    "svg": "ui/01_orbital_cyan/svg/health_fill.svg"
+  },
+  "shield_track": {
+    "rect": [
+      2,
+      852,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/shield_track.png",
+    "svg": "ui/01_orbital_cyan/svg/shield_track.svg"
+  },
+  "shield_fill": {
+    "rect": [
+      264,
+      852,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/shield_fill.png",
+    "svg": "ui/01_orbital_cyan/svg/shield_fill.svg"
+  },
+  "energy_track": {
+    "rect": [
+      526,
+      852,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/energy_track.png",
+    "svg": "ui/01_orbital_cyan/svg/energy_track.svg"
+  },
+  "energy_fill": {
+    "rect": [
+      788,
+      852,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/energy_fill.png",
+    "svg": "ui/01_orbital_cyan/svg/energy_fill.svg"
+  },
+  "xp_track": {
+    "rect": [
+      1050,
+      852,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/xp_track.png",
+    "svg": "ui/01_orbital_cyan/svg/xp_track.svg"
+  },
+  "xp_fill": {
+    "rect": [
+      2,
+      884,
+      256,
+      26
+    ],
+    "margins_ltrb": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "png": "ui/01_orbital_cyan/png/xp_fill.png",
+    "svg": "ui/01_orbital_cyan/svg/xp_fill.svg"
+  },
+  "checkbox_off": {
+    "rect": [
+      264,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/checkbox_off.png",
+    "svg": "ui/01_orbital_cyan/svg/checkbox_off.svg"
+  },
+  "checkbox_on": {
+    "rect": [
+      314,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/checkbox_on.png",
+    "svg": "ui/01_orbital_cyan/svg/checkbox_on.svg"
+  },
+  "checkbox_disabled": {
+    "rect": [
+      364,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/checkbox_disabled.png",
+    "svg": "ui/01_orbital_cyan/svg/checkbox_disabled.svg"
+  },
+  "radio_off": {
+    "rect": [
+      414,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/radio_off.png",
+    "svg": "ui/01_orbital_cyan/svg/radio_off.svg"
+  },
+  "radio_on": {
+    "rect": [
+      464,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/radio_on.png",
+    "svg": "ui/01_orbital_cyan/svg/radio_on.svg"
+  },
+  "slider_grab": {
+    "rect": [
+      514,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/slider_grab.png",
+    "svg": "ui/01_orbital_cyan/svg/slider_grab.svg"
+  },
+  "slider_hover": {
+    "rect": [
+      564,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/slider_hover.png",
+    "svg": "ui/01_orbital_cyan/svg/slider_hover.svg"
+  },
+  "close_button": {
+    "rect": [
+      614,
+      884,
+      44,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/close_button.png",
+    "svg": "ui/01_orbital_cyan/svg/close_button.svg"
+  },
+  "slider_track": {
+    "rect": [
+      664,
+      884,
+      200,
+      16
+    ],
+    "margins_ltrb": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "png": "ui/01_orbital_cyan/png/slider_track.png",
+    "svg": "ui/01_orbital_cyan/svg/slider_track.svg"
+  },
+  "slider_fill": {
+    "rect": [
+      870,
+      884,
+      200,
+      16
+    ],
+    "margins_ltrb": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "png": "ui/01_orbital_cyan/png/slider_fill.png",
+    "svg": "ui/01_orbital_cyan/svg/slider_fill.svg"
+  },
+  "divider": {
+    "rect": [
+      1076,
+      884,
+      200,
+      16
+    ],
+    "margins_ltrb": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "png": "ui/01_orbital_cyan/png/divider.png",
+    "svg": "ui/01_orbital_cyan/svg/divider.svg"
+  },
+  "scroll_track": {
+    "rect": [
+      1282,
+      884,
+      18,
+      112
+    ],
+    "margins_ltrb": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "png": "ui/01_orbital_cyan/png/scroll_track.png",
+    "svg": "ui/01_orbital_cyan/svg/scroll_track.svg"
+  },
+  "scroll_thumb": {
+    "rect": [
+      1306,
+      884,
+      18,
+      112
+    ],
+    "margins_ltrb": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "png": "ui/01_orbital_cyan/png/scroll_thumb.png",
+    "svg": "ui/01_orbital_cyan/svg/scroll_thumb.svg"
+  },
+  "toggle_on": {
+    "rect": [
+      1330,
+      884,
+      92,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/toggle_on.png",
+    "svg": "ui/01_orbital_cyan/svg/toggle_on.svg"
+  },
+  "toggle_off": {
+    "rect": [
+      1428,
+      884,
+      92,
+      44
+    ],
+    "margins_ltrb": [
+      21,
+      21,
+      21,
+      21
+    ],
+    "png": "ui/01_orbital_cyan/png/toggle_off.png",
+    "svg": "ui/01_orbital_cyan/svg/toggle_off.svg"
+  }
+}
