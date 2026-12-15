@@ -56,3 +56,10 @@ Godot has a sample project. No plug-ins are needed.
 Gemini generated the commander portrait and bridge illustration. A human selected and reviewed both images. The cards and tokens derive from the portrait. We generated UI, icons and DSP sounds locally using original scripts. AI assisted with documentation and preparation of this release.
 
 Commercial use is allowed under [MIT](LICENSE). Retain the copyright and license notice when distributing copies or substantial portions. The store ZIP carries its own commercial-use terms.
+
+## Interactive Browser Showroom & Complete Editions
+
+- **[Live 3D GLB Showroom & 15 Playable RPG UI Demos](https://small-hours-assets.vercel.app/playground)** — test modular 0% AI Blender 3D worlds and RPG/Sci-Fi UI kits live in your browser.
+- **[Orbital Deck Sci-Fi RPG UI ($5.99 Winter Sale)](https://small-hours-assets.vercel.app/orbital-deck-scifi-rpg-ui)** & **[Lantern & Parchment Fantasy RPG UI ($5.99 Winter Sale)](https://small-hours-assets.vercel.app/lantern-parchment-fantasy-rpg-ui)**.
+- **[Complete 5-Pack RPG & UI Creator Bundle ($19.99, Save 64%)](https://itch.io/s/236918/small-hours-complete-rpg-ui-creator-bundle-5-packs)** · **[256 Hand-Painted RPG Icons Mega Bundle ($9.99, Save 59%)](https://itch.io/s/237689/256-hand-painted-rpg-icons-mega-bundle-4-packs)**.
+- **[Free 0% AI Stylized 3D Sci-Fi Starter ($0 on Fab)](https://small-hours-assets.vercel.app/free-scifi-station-starter)** — 12 procedural Blender 3D pieces with 2K PBR & commercial license.
